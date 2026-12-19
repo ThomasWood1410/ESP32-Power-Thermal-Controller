@@ -32,5 +32,11 @@
   "idf.customExtraVars": {
     "IDF_TARGET": "esp32"
   },
-  "idf.port": "COM3"
+  "idf.port": "COM3",
+  "idf.flashType": "UART",
+  "github.copilot.enable": {
+    "*": true,
+    "c": false,
+    "cpp": false
+  }
 }

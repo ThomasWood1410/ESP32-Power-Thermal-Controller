@@ -1,2 +1,10 @@
-idf_component_register(SRCS "main.c"
-                    INCLUDE_DIRS ".")
+idf_component_register(
+    SRCS 
+        "main.c" 
+        "LEDs/led_driver.c"
+        "button/button.c"
+    INCLUDE_DIRS 
+        "."
+        "LEDs"
+        "button"
+)
